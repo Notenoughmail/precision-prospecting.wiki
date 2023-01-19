@@ -31,7 +31,7 @@ onEvent('item.registry', event => {
 	// Registers a new prospector item with 100 ticks of cool down between uses and a primary radius of 3 blocks (7 wide total)
 	event.create('my_custom_prospector', 'custom_prospector').coolDownBaseline(100).primaryRadiusBaseline(3)
 	// These two are equivalent!
-	// Registers a new prospector item with a radii of 3 and displacement of 5
+	// Registers a new prospector item with radii of 3 and displacement of 5
 	event.create('my_custom_surface_sampler', 'custom_prospector').primaryRadiusBaseline(3).secondaryRadiusBaseline(3).displacementBaseline(5)
 	event.create('my_custom_surface_sampler_simplified', 'custom_prospector').dimensionsBaseline(3, 3, 5)
 })
