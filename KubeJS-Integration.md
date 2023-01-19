@@ -1,4 +1,4 @@
-This page is the documentation for Precision Prospecting's integration with KubeJS.
+This page is the documentation for Precision Prospecting's optional integration with KubeJS.
 
 ## Tool Types
 Precision Prospecting adds three new [item types](https://mods.latvian.dev/link/9#bkmrk-valid-item-types%3A) which can be used in your scripts, they are:
