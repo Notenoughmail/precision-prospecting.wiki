@@ -1,7 +1,7 @@
 This page is the documentation for Precision Prospecting's optional integration with KubeJS.
 
 ## Tool Types
-Precision Prospecting adds three new [item types](https://mods.latvian.dev/link/9#bkmrk-valid-item-types%3A) which can be used in your scripts, they are:
+Precision Prospecting adds four new [item types](https://mods.latvian.dev/link/9#bkmrk-valid-item-types%3A) which can be used in your scripts, they are:
 - `'prospector_hammer'`,
 - `'prospector_drill'`, 
 - `'mineral_prospector'`, and
@@ -48,7 +48,7 @@ TFC automatically makes lang keys for any block prospected, however it does not 
   "block.minecraft.water.prospected": "Water"
 }
 ```
-in a `tfc\lang\en_us.json` (this can easily be done through KubeJS' inbuilt resource pack) in order for the tool to say "Found [quality] Sample of Water" whenever it finds water.
+in a `tfc\lang\en_us.json` (this can easily be done through KubeJS's inbuilt resource pack) in order for the tool to say "Found [quality] Sample of Water" whenever it finds water.
 
 ## Radii and Displacement Meanings
 Prospecting tools work by scanning a box in the world, with the dimensions of the box being determined by the two `radii`.
