@@ -64,7 +64,7 @@ Looking for KubeJS documentation? Try [here](https://github.com/Notenoughmail/pr
 - Commits
   - [Advancements](https://github.com/Notenoughmail/precision-prospecting/commit/6ecb0229e299f503aa92c45b4e88880a00c7ac86)
 
-### 0.2 
+### 0.2 Textured Hammers (Nov. 8, 2022)
 - Make Prospector's Hammers survival friendly
 - Add field guide chapter on Prospector's Hammers
 - Commits
