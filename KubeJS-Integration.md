@@ -41,6 +41,15 @@ onEvent('item.registry', event => {
 })
 ```
 
+## Notes on Using the prospectBlockTag Method
+TFC automatically makes lang keys for any block prospected, however it does not automatically not fill them, you will have to do this yourself. The structure is simple, simply the normal key with `.prospected` appended to the end, so when using my_dowsing_rod from the examples, we would need:
+```json
+{
+  "block.minecraft.water.prospected": "Water"
+}
+```
+in a `tfc\lang\en_us.json` (this can easily be done through KubeJS' inbuilt resource pack) in order for the tool to say "Found [quality] Samples of Water" whenever finds water.
+
 ## Radii and Displacement Meanings
 Prospecting tools work by scanning a box in the world, with the dimensions of the box being determined by the two `radii`.
 
