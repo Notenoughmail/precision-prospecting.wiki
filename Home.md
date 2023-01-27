@@ -32,7 +32,7 @@ Looking for KubeJS documentation? Try [here](https://github.com/Notenoughmail/pr
 - Add Russian translations for 0.4 items; provided by `-KeiMuriKXe#8356` on Discord
 - Commits
   - [The Mineral Prospector](https://github.com/Notenoughmail/precision-prospecting/commit/6ecb0229e299f503aa92c45b4e88880a00c7ac86)
-  - [Update ProspectorItem.java](https://github.com/Notenoughmail/precision-prospecting/commit/6ecb0229e299f503aa92c45b4e88880a00c7ac86)
+  - [Update ProspectorItem.java](https://github.com/Notenoughmail/precision-prospecting/commit/26f64034bc9a63894f040a01c3380b8f8effd049)
   - [Tag Based Prospecting](https://github.com/Notenoughmail/precision-prospecting/commit/6ecb0229e299f503aa92c45b4e88880a00c7ac86)
   - [Russian Translations](https://github.com/Notenoughmail/precision-prospecting/commit/6ecb0229e299f503aa92c45b4e88880a00c7ac86)
 
