@@ -36,19 +36,23 @@ onEvent('item.registry', event => {
 	// Registers a new prospector item with radii of 3 and displacement of 5
 	event.create('my_custom_surface_sampler', 'custom_prospector').primaryRadiusBaseline(3).secondaryRadiusBaseline(3).displacementBaseline(5)
 	event.create('my_custom_surface_sampler_simplified', 'custom_prospector').dimensionsBaseline(3, 3, 5)
-	// Registers a new prospector item that scans for any block with the minecraft:water tag
+	// Registers a new prospector item that scans for any block with the #tfc:clay tag (Silt/Loam/etc. Clay Dirt/Grass)
+	event.create('my_clay_finder', 'custom_prospector').prospectBlockTag('tfc:clay')
+	// This does not work, as #minecraft:water is a fluid tag, however add #miencraft:water as a block tag and it will work
 	event.create('my_dowsing_rod', 'custom_prospector').prospectBlockTag('minecraft:water')
 })
 ```
 
 ## Notes on Using the prospectBlockTag Method
-TFC automatically makes lang keys for any block prospected, however it does not automatically not fill them, you will have to do this yourself. The structure is simple, simply the normal key with `.prospected` appended to the end, so when using `my_dowsing_rod` from the examples, you would need:
+TFC automatically makes lang keys for any block prospected, however it does not automatically not fill them, you will have to do this yourself. The structure is simple, simply the normal lang key with `.prospected` appended to the end, so when using `my_clay_finder` from the examples, you would need:
 ```json
 {
-  "block.minecraft.water.prospected": "Water"
+  "block.tfc.clay.silt.prospected": "Clay",
+  "block.tfc.clay.loam.prospected": "Clay",
+  "etc": "etc"
 }
 ```
-in a `tfc\lang\en_us.json` (this can easily be done through KubeJS's inbuilt resource pack) in order for the tool to say "Found [quality] Sample of Water" whenever it finds water.
+in a `tfc\lang\en_us.json` (this can easily be done through KubeJS's inbuilt resource pack) in order for the tool to say "Found [quality] Sample of Clay" whenever it finds a clay block.
 
 ## Radii and Displacement Meanings
 Prospecting tools work by scanning a box in the world, with the dimensions of the box being determined by the two `radii`.
