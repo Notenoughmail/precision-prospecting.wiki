@@ -1,8 +1,14 @@
 Looking for KubeJS documentation? Try [here](https://github.com/Notenoughmail/precision-prospecting/wiki/KubeJS-Integration) or look in the side bar
 
 # Changelog
+### 0.5.3 Channel Casting Integration
+(CF Release) (Feb. 3, 2023) (Current)
+- Add optional integration with [TFC Casting with Channels](https://www.curseforge.com/minecraft/mc-mods/tfc-casting-with-channels)
+- Commits
+  - [Channel Casting Integration](https://github.com/Notenoughmail/precision-prospecting/commit/d8daa704e9692a0b90af06dfb909f30e18a12b8b)
+
 ### 0.5.2 Translated Minerals 
-(CF Release) (Jan. 25, 2023) (Current)
+(CF Release) (Jan. 25, 2023)
 - Update Russian translations
 - Add Ukrainian translations
 - Fix high tier tools not having metal bits in their handles
