@@ -1,5 +1,7 @@
 This page is the documentation for Precision Prospecting's optional integration with KubeJS.
 
+**Note**: This is a 1.18 only feature, and will be available through KubeJS-TFC instead for 1.20+
+
 ## Tool Types
 Precision Prospecting adds four new [item types](https://mods.latvian.dev/link/9#bkmrk-valid-item-types%3A) which can be used in your scripts, they are:
 - `'prospector_hammer'`,
