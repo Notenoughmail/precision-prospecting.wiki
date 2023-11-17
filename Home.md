@@ -1,8 +1,13 @@
 Looking for KubeJS documentation? Try [here](https://github.com/Notenoughmail/precision-prospecting/wiki/KubeJS-Integration) or look in the side bar
 
 # Changelog
+### 1.0.0 The 1.20 Special
+(CF & Modrinth Release) (Nov. 17, 2023) (Current)
+- Initial 1.20 release!
+- Remove KubeJS and TFC Casting With Channels compat
+- Add server configs to control the radii and displacement of the prospectors
 ### 0.5.3 Vexxing Visuals
-(CF Release) (Mar. 10, 2023) (Current)
+(CF Release) (Mar. 10, 2023)
 - Add a built-in resource pack in the style of [Vexxed Visuals: TFC](https://www.curseforge.com/minecraft/texture-packs/terrafirmacraft-vexxed-vanilla)
 - Some book fixes
 - Commits
