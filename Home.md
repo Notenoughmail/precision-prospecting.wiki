@@ -1,3 +1,5 @@
+These pages are still valid for 1.18, but there's a [new wiki](https://notenoughmail.github.io/precpros/) which I hope is ever so slightly better than the GitHub wiki
+
 Looking for KubeJS documentation? Try [here](https://github.com/Notenoughmail/precision-prospecting/wiki/KubeJS-Integration) or look in the side bar
 
 # Changelog
